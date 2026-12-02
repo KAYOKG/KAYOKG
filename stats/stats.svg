@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">KG's GitHub Stats, Rank: A+</title>
-        <desc id="descId">Total Stars Earned: 15635, Total Commits  : 15635, Total PRs: 59, Total Issues: 22, Contributed to (last year): 7</desc>
+        <desc id="descId">Total Stars Earned: 15648, Total Commits  : 15648, Total PRs: 59, Total Issues: 22, Contributed to (last year): 7</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -67,7 +67,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 47.004643787177265;
+        stroke-dashoffset: 46.87725942353039;
       }
     }
   
