@@ -8,7 +8,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">KG's GitHub Stats, Rank: A+</title>
-        <desc id="descId">Total Stars Earned: 15669, Total Commits  : 15669, Total PRs: 68, Total Issues: 30, Contributed to (last year): 7</desc>
+        <desc id="descId">Total Stars Earned: 15675, Total Commits  : 15675, Total PRs: 72, Total Issues: 31, Contributed to (last year): 8</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -66,7 +66,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 39.96817373731507;
+        stroke-dashoffset: 38.82411808497588;
       }
     }
   
@@ -170,7 +170,7 @@
         x="219.01"
         y="12.5"
         data-testid="commits"
-      >3.8k</text>
+      >3.6k</text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
@@ -185,7 +185,7 @@
         x="219.01"
         y="12.5"
         data-testid="prs"
-      >68</text>
+      >72</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
@@ -200,7 +200,7 @@
         x="219.01"
         y="12.5"
         data-testid="issues"
-      >30</text>
+      >31</text>
     </g>
   </g><g transform="translate(0, 100)">
     <g class="stagger" style="animation-delay: 1050ms" transform="translate(25, 0)">
@@ -215,7 +215,7 @@
         x="219.01"
         y="12.5"
         data-testid="contribs"
-      >7</text>
+      >8</text>
     </g>
   </g>
     </svg>
