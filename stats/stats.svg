@@ -8,8 +8,8 @@
         role="img"
         aria-labelledby="descId"
       >
-        <title id="titleId">KG's GitHub Stats, Rank: A+</title>
-        <desc id="descId">Total Stars Earned: 15675, Total Commits  : 15675, Total PRs: 72, Total Issues: 31, Contributed to (last year): 8</desc>
+        <title id="titleId">KAYOKG's GitHub Stats, Rank: A+</title>
+        <desc id="descId">Total Stars Earned: 15681, Total Commits  : 15681, Total PRs: 72, Total Issues: 34, Contributed to (last year): 8</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -67,7 +67,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 38.82411808497588;
+        stroke-dashoffset: 37.914438739302796;
       }
     }
   
@@ -120,7 +120,7 @@
         y="0"
         class="header"
         data-testid="header"
-      >KG's GitHub Stats</text>
+      >KAYOKG's GitHub Stats</text>
     </g>
       </g>
     
@@ -201,7 +201,7 @@
         x="219.01"
         y="12.5"
         data-testid="issues"
-      >31</text>
+      >34</text>
     </g>
   </g><g transform="translate(0, 100)">
     <g class="stagger" style="animation-delay: 1050ms" transform="translate(25, 0)">
