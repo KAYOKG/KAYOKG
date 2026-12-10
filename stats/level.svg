@@ -55,7 +55,7 @@
             stroke-dasharray: 0,2000;
         }
         to {
-            stroke-dasharray: 331.29,2000;
+            stroke-dasharray: 326.01,2000;
         }
     }
 
@@ -128,7 +128,7 @@
 
     <g data-testid="card-title" transform="translate(25, 35)">
         <g transform="translate(0, 0)">
-            <text class="header" data-testid="header">KG</text>
+            <text class="header" data-testid="header">KAYOKG</text>
         </g>
     </g>
 
@@ -145,7 +145,7 @@
         <g transform="translate(250, 100)">
             <rect x="0" y="0" width="175" rx="5" height="8" class="progressbar-opacity" />
             <rect x="0" y="0" width="0" rx="5" height="8" class="progressbar">
-                <animate attributeName="width" from="0" to="161.04222826086956" begin="1s" dur="2s" fill="freeze"></animate>
+                <animate attributeName="width" from="0" to="158.4780027173913" begin="1s" dur="2s" fill="freeze"></animate>
             </rect>
         </g>
 
@@ -159,7 +159,7 @@
                     </svg>
 
                     <text class="stat bold" x="25" y="12.5">Total Stars:</text>
-                    <text class="stat" x="160" y="12.5" data-testid="stars">61.4K</text>
+                    <text class="stat" x="160" y="12.5" data-testid="stars">61.9K</text>
                 </g>
             </g>
             <g transform="translate(0, 27)">
@@ -170,7 +170,7 @@
                     </svg>
 
                     <text class="stat bold" x="25" y="12.5">Total Commits:</text>
-                    <text class="stat" x="160" y="12.5" data-testid="commits">4.7K</text>
+                    <text class="stat" x="160" y="12.5" data-testid="commits">2.1K</text>
                 </g>
             </g>
             <g transform="translate(0, 54)">
@@ -181,7 +181,7 @@
                     </svg>
 
                     <text class="stat bold" x="25" y="12.5">Total PRs:</text>
-                    <text class="stat" x="160" y="12.5" data-testid="prs">33</text>
+                    <text class="stat" x="160" y="12.5" data-testid="prs">72</text>
                 </g>
             </g>
             <g transform="translate(0, 81)">
@@ -192,7 +192,7 @@
                     </svg>
 
                     <text class="stat bold" x="25" y="12.5">Total Issues:</text>
-                    <text class="stat" x="160" y="12.5" data-testid="issues">5</text>
+                    <text class="stat" x="160" y="12.5" data-testid="issues">36</text>
                 </g>
             </g>
             <g transform="translate(0, 108)">
@@ -203,7 +203,7 @@
                     </svg>
 
                     <text class="stat bold" x="25" y="12.5">Contributed to:</text>
-                    <text class="stat" x="160" y="12.5" data-testid="contribs">18</text>
+                    <text class="stat" x="160" y="12.5" data-testid="contribs">13</text>
                 </g>
             </g>
         </svg>
