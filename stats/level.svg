@@ -55,7 +55,7 @@
             stroke-dasharray: 0,2000;
         }
         to {
-            stroke-dasharray: 326.01,2000;
+            stroke-dasharray: 326.02,2000;
         }
     }
 
@@ -145,7 +145,7 @@
         <g transform="translate(250, 100)">
             <rect x="0" y="0" width="175" rx="5" height="8" class="progressbar-opacity" />
             <rect x="0" y="0" width="0" rx="5" height="8" class="progressbar">
-                <animate attributeName="width" from="0" to="158.4780027173913" begin="1s" dur="2s" fill="freeze"></animate>
+                <animate attributeName="width" from="0" to="158.48042798913042" begin="1s" dur="2s" fill="freeze"></animate>
             </rect>
         </g>
 
