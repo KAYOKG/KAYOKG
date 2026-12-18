@@ -63,7 +63,15 @@
 
 ## ☁️ DevOps & Cloud
 
-### Containerização e Orquestração
+### Cloud
+
+<div align="center">
+
+![AWS](https://img.shields.io/badge/Amazon_AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
+
+</div>
+
+### Containerização e Kubernetes
 
 <div align="center">
 
@@ -80,6 +88,7 @@
 ![Crossplane](https://img.shields.io/badge/Crossplane-183d54?style=for-the-badge&logo=crossplane&logoColor=white)
 ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
 ![Ansible](https://img.shields.io/badge/Ansible-000000?style=for-the-badge&logo=ansible&logoColor=white)
+![cdk8s](https://img.shields.io/badge/cdk8s-d8e3ea?style=for-the-badge&logo=cdk8s&logoColor=black)
 
 </div>
 
@@ -89,25 +98,30 @@
 
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
 ![Argo CD](https://img.shields.io/badge/Argo_CD-1e0b3e?style=for-the-badge&logo=argo&logoColor=white)
-![cdk8s](https://img.shields.io/badge/cdk8s-d8e3ea?style=for-the-badge&logo=cdk8s&logoColor=black)
 
 </div>
 
-### Monitoramento, Logs e Alertas
+### Observabilidade
 
 <div align="center">
 
 ![Grafana](https://img.shields.io/badge/Grafana-F2F4F9?style=for-the-badge&logo=grafana&logoColor=orange&labelColor=F2F4F9)
 ![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-4f62ad?style=for-the-badge&logo=opentelemetry&logoColor=white)
+
+</div>
+
+### Segurança e Políticas
+
+<div align="center">
+
 ![Kyverno](https://img.shields.io/badge/Kyverno-e77e5b?style=for-the-badge&logo=kyverno&logoColor=white)
 
 </div>
 
-### Ferramentas de Operações
+### Operações de Kubernetes
 
 <div align="center">
 
-![AWS](https://img.shields.io/badge/Amazon_AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
 ![Komodor](https://img.shields.io/badge/Komodor-1347ff?style=for-the-badge&logo=komodor&logoColor=white)
 
 </div>
