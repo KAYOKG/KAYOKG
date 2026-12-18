@@ -32,99 +32,24 @@
 
 ## 🛠️ Tech Stack
 
-### Front-end
-
-<div align="center">
-
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
-
-</div>
-
-### Back-end
-
-<div align="center">
-
-![GoLang](https://img.shields.io/badge/GoLang-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
-
-</div>
-
-### Mobile
-
-<div align="center">
-
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-
-</div>
+| Área | Tecnologias |
+| --- | --- |
+| Front-end | ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white) ![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white) |
+| Back-end | ![GoLang](https://img.shields.io/badge/GoLang-00ADD8?style=for-the-badge&logo=go&logoColor=white) ![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white) |
+| Mobile | ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black) |
 
 
 ## ☁️ DevOps & Cloud
 
-### Cloud
-
-<div align="center">
-
-![AWS](https://img.shields.io/badge/Amazon_AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
-
-</div>
-
-### Containerização e Kubernetes
-
-<div align="center">
-
-![Docker](https://img.shields.io/badge/docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![K3s](https://img.shields.io/badge/k3s-FFC61C?style=for-the-badge&logo=k3s&logoColor=black)
-![Amazon EKS](https://img.shields.io/badge/Amazon%20EKS-FF9900?style=for-the-badge&logo=amazoneks&logoColor=white)
-
-</div>
-
-### Infraestrutura como Código (IaC) e Automação
-
-<div align="center">
-
-![Crossplane](https://img.shields.io/badge/Crossplane-183d54?style=for-the-badge&logo=crossplane&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
-![Ansible](https://img.shields.io/badge/Ansible-000000?style=for-the-badge&logo=ansible&logoColor=white)
-![cdk8s](https://img.shields.io/badge/cdk8s-d8e3ea?style=for-the-badge&logo=cdk8s&logoColor=black)
-
-</div>
-
-### CI/CD e GitOps
-
-<div align="center">
-
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
-![Argo CD](https://img.shields.io/badge/Argo_CD-1e0b3e?style=for-the-badge&logo=argo&logoColor=white)
-
-</div>
-
-### Observabilidade
-
-<div align="center">
-
-![Grafana](https://img.shields.io/badge/Grafana-F2F4F9?style=for-the-badge&logo=grafana&logoColor=orange&labelColor=F2F4F9)
-![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-4f62ad?style=for-the-badge&logo=opentelemetry&logoColor=white)
-
-</div>
-
-### Segurança e Políticas
-
-<div align="center">
-
-![Kyverno](https://img.shields.io/badge/Kyverno-e77e5b?style=for-the-badge&logo=kyverno&logoColor=white)
-
-</div>
-
-### Operações de Kubernetes
-
-<div align="center">
-
-![Komodor](https://img.shields.io/badge/Komodor-1347ff?style=for-the-badge&logo=komodor&logoColor=white)
-
-</div>
+| Área | Tecnologias |
+| --- | --- |
+| Cloud | ![AWS](https://img.shields.io/badge/Amazon_AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white) |
+| Containers | ![Docker](https://img.shields.io/badge/docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![K3s](https://img.shields.io/badge/k3s-FFC61C?style=for-the-badge&logo=k3s&logoColor=black) ![Amazon EKS](https://img.shields.io/badge/Amazon%20EKS-FF9900?style=for-the-badge&logo=amazoneks&logoColor=white) |
+| IaC e Automação | ![Crossplane](https://img.shields.io/badge/Crossplane-183d54?style=for-the-badge&logo=crossplane&logoColor=white) ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white) ![Ansible](https://img.shields.io/badge/Ansible-000000?style=for-the-badge&logo=ansible&logoColor=white) ![cdk8s](https://img.shields.io/badge/cdk8s-d8e3ea?style=for-the-badge&logo=cdk8s&logoColor=black) |
+| CI/CD e GitOps | ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white) ![Argo CD](https://img.shields.io/badge/Argo_CD-1e0b3e?style=for-the-badge&logo=argo&logoColor=white) |
+| Observabilidade | ![Grafana](https://img.shields.io/badge/Grafana-F2F4F9?style=for-the-badge&logo=grafana&logoColor=orange&labelColor=F2F4F9) ![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-4f62ad?style=for-the-badge&logo=opentelemetry&logoColor=white) |
+| Segurança | ![Kyverno](https://img.shields.io/badge/Kyverno-e77e5b?style=for-the-badge&logo=kyverno&logoColor=white) |
+| Operações | ![Komodor](https://img.shields.io/badge/Komodor-1347ff?style=for-the-badge&logo=komodor&logoColor=white) |
 
 ---
 
