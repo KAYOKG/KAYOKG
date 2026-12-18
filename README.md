@@ -32,24 +32,70 @@
 
 ## 🛠️ Tech Stack
 
-| Área | Tecnologias |
-| --- | --- |
-| Front-end | ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white) ![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white) |
-| Back-end | ![GoLang](https://img.shields.io/badge/GoLang-00ADD8?style=for-the-badge&logo=go&logoColor=white) ![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white) |
-| Mobile | ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black) |
+<table width="100%">
+  <thead>
+    <tr>
+      <th width="180">Área</th>
+      <th width="640">Tecnologias</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Front-end</td>
+      <td><img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&amp;logo=typescript&amp;logoColor=white"> <img alt="Rust" src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&amp;logo=rust&amp;logoColor=white"></td>
+    </tr>
+    <tr>
+      <td>Back-end</td>
+      <td><img alt="GoLang" src="https://img.shields.io/badge/GoLang-00ADD8?style=for-the-badge&amp;logo=go&amp;logoColor=white"> <img alt="Rust" src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&amp;logo=rust&amp;logoColor=white"></td>
+    </tr>
+    <tr>
+      <td>Mobile</td>
+      <td><img alt="Dart" src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&amp;logo=dart&amp;logoColor=white"> <img alt="Flutter" src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&amp;logo=flutter&amp;logoColor=white"> <img alt="Firebase" src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&amp;logo=firebase&amp;logoColor=black"></td>
+    </tr>
+  </tbody>
+</table>
 
 
 ## ☁️ DevOps & Cloud
 
-| Área | Tecnologias |
-| --- | --- |
-| Cloud | ![AWS](https://img.shields.io/badge/Amazon_AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white) |
-| Containers | ![Docker](https://img.shields.io/badge/docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![K3s](https://img.shields.io/badge/k3s-FFC61C?style=for-the-badge&logo=k3s&logoColor=black) ![Amazon EKS](https://img.shields.io/badge/Amazon%20EKS-FF9900?style=for-the-badge&logo=amazoneks&logoColor=white) |
-| IaC e Automação | ![Crossplane](https://img.shields.io/badge/Crossplane-183d54?style=for-the-badge&logo=crossplane&logoColor=white) ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white) ![Ansible](https://img.shields.io/badge/Ansible-000000?style=for-the-badge&logo=ansible&logoColor=white) ![cdk8s](https://img.shields.io/badge/cdk8s-d8e3ea?style=for-the-badge&logo=cdk8s&logoColor=black) |
-| CI/CD e GitOps | ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white) ![Argo CD](https://img.shields.io/badge/Argo_CD-1e0b3e?style=for-the-badge&logo=argo&logoColor=white) |
-| Observabilidade | ![Grafana](https://img.shields.io/badge/Grafana-F2F4F9?style=for-the-badge&logo=grafana&logoColor=orange&labelColor=F2F4F9) ![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-4f62ad?style=for-the-badge&logo=opentelemetry&logoColor=white) |
-| Segurança | ![Kyverno](https://img.shields.io/badge/Kyverno-e77e5b?style=for-the-badge&logo=kyverno&logoColor=white) |
-| Operações | ![Komodor](https://img.shields.io/badge/Komodor-1347ff?style=for-the-badge&logo=komodor&logoColor=white) |
+<table width="100%">
+  <thead>
+    <tr>
+      <th width="180">Área</th>
+      <th width="640">Tecnologias</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Cloud</td>
+      <td><img alt="AWS" src="https://img.shields.io/badge/Amazon_AWS-FF9900?style=for-the-badge&amp;logo=amazonaws&amp;logoColor=white"></td>
+    </tr>
+    <tr>
+      <td>Containers</td>
+      <td><img alt="Docker" src="https://img.shields.io/badge/docker-2496ED?style=for-the-badge&amp;logo=docker&amp;logoColor=white"> <img alt="K3s" src="https://img.shields.io/badge/k3s-FFC61C?style=for-the-badge&amp;logo=k3s&amp;logoColor=black"> <img alt="Amazon EKS" src="https://img.shields.io/badge/Amazon%20EKS-FF9900?style=for-the-badge&amp;logo=amazoneks&amp;logoColor=white"></td>
+    </tr>
+    <tr>
+      <td>IaC e Automa&#231;&#227;o</td>
+      <td><img alt="Crossplane" src="https://img.shields.io/badge/Crossplane-183d54?style=for-the-badge&amp;logo=crossplane&amp;logoColor=white"> <img alt="Terraform" src="https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&amp;logo=terraform&amp;logoColor=white"> <img alt="Ansible" src="https://img.shields.io/badge/Ansible-000000?style=for-the-badge&amp;logo=ansible&amp;logoColor=white"> <img alt="cdk8s" src="https://img.shields.io/badge/cdk8s-d8e3ea?style=for-the-badge&amp;logo=cdk8s&amp;logoColor=black"></td>
+    </tr>
+    <tr>
+      <td>CI/CD e GitOps</td>
+      <td><img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&amp;logo=github-actions&amp;logoColor=white"> <img alt="Argo CD" src="https://img.shields.io/badge/Argo_CD-1e0b3e?style=for-the-badge&amp;logo=argo&amp;logoColor=white"></td>
+    </tr>
+    <tr>
+      <td>Observabilidade</td>
+      <td><img alt="Grafana" src="https://img.shields.io/badge/Grafana-F2F4F9?style=for-the-badge&amp;logo=grafana&amp;logoColor=orange&amp;labelColor=F2F4F9"> <img alt="OpenTelemetry" src="https://img.shields.io/badge/OpenTelemetry-4f62ad?style=for-the-badge&amp;logo=opentelemetry&amp;logoColor=white"></td>
+    </tr>
+    <tr>
+      <td>Seguran&#231;a</td>
+      <td><img alt="Kyverno" src="https://img.shields.io/badge/Kyverno-e77e5b?style=for-the-badge&amp;logo=kyverno&amp;logoColor=white"></td>
+    </tr>
+    <tr>
+      <td>Opera&#231;&#245;es</td>
+      <td><img alt="Komodor" src="https://img.shields.io/badge/Komodor-1347ff?style=for-the-badge&amp;logo=komodor&amp;logoColor=white"></td>
+    </tr>
+  </tbody>
+</table>
 
 ---
 
